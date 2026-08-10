@@ -1,0 +1,123 @@
+{
+  "version": "1.17",
+  "identifier": "showcase-units",
+  "language": "en",
+  "title": "Units: no pixels anywhere",
+  "subtitle": "Points, percentages of the screen, and a font size that is only a starting value.",
+  "layout": {
+    "columns": 20,
+    "width": 1024,
+    "margin": 60,
+    "gutter": 20
+  },
+  "metadata": {
+    "excerpt": "A visual showcase of pt, vh and vw in Apple News Format."
+  },
+  "documentStyle": {
+    "backgroundColor": "#FFFFFF"
+  },
+
+  "components": [
+    {
+      "role": "title",
+      "layout": "titleLayout",
+      "textStyle": "titleStyle",
+      "text": "No pixels anywhere"
+    },
+    {
+      "role": "intro",
+      "layout": "introLayout",
+      "textStyle": "introStyle",
+      "text": "Three blocks, same width, different units. Open this on a phone and on a tablet: the grey one never changes, the other two do."
+    },
+
+    {
+      "identifier": "colPt",
+      "role": "body",
+      "layout": "boxPoints",
+      "style": "boxGrey",
+      "textStyle": "boxLabelDark",
+      "text": "200\npoints"
+    },
+    {
+      "role": "body",
+      "layout": "boxVh",
+      "style": "boxBlue",
+      "textStyle": "boxLabel",
+      "text": "25vh\nscreen height",
+      "anchor": { "targetComponentIdentifier": "colPt", "originAnchorPosition": "top", "targetAnchorPosition": "top" }
+    },
+    {
+      "role": "body",
+      "layout": "boxVw",
+      "style": "boxTeal",
+      "textStyle": "boxLabel",
+      "text": "25vw\nscreen width",
+      "anchor": { "targetComponentIdentifier": "colPt", "originAnchorPosition": "top", "targetAnchorPosition": "top" }
+    },
+
+    {
+      "role": "body",
+      "layout": "noteLayout",
+      "textStyle": "noteStyle",
+      "text": "And the font size is not final either. Change the text size in system settings and read this paragraph again — every size in the article scales with it, and nothing breaks."
+    }
+  ],
+
+  "componentTextStyles": {
+    "titleStyle": {
+      "fontName": "HelveticaNeue-Bold",
+      "fontSize": 40,
+      "lineHeight": 48,
+      "textColor": "#111418",
+      "textAlignment": "left"
+    },
+    "introStyle": {
+      "fontName": "HelveticaNeue",
+      "fontSize": 19,
+      "lineHeight": 28,
+      "textColor": "#4A5560",
+      "textAlignment": "left"
+    },
+    "boxLabel": {
+      "fontName": "Menlo-Bold",
+      "fontSize": 14,
+      "lineHeight": 22,
+      "textColor": "#FFFFFF",
+      "textAlignment": "left"
+    },
+    "boxLabelDark": {
+      "fontName": "Menlo-Bold",
+      "fontSize": 14,
+      "lineHeight": 22,
+      "textColor": "#3A434D",
+      "textAlignment": "left"
+    },
+    "noteStyle": {
+      "fontName": "HelveticaNeue",
+      "fontSize": 17,
+      "lineHeight": 26,
+      "textColor": "#22282E",
+      "textAlignment": "left"
+    }
+  },
+
+  "componentStyles": {
+    "boxGrey": {
+      "backgroundColor": "#E7ECF2",
+      "border": { "all": { "width": 1, "color": "#C3CDD9" } }
+    },
+    "boxBlue": { "backgroundColor": "#1D4ED8" },
+    "boxTeal": { "backgroundColor": "#0F766E" }
+  },
+
+  "componentLayouts": {
+    "titleLayout": { "columnStart": 0, "columnSpan": 20, "margin": { "top": 40, "bottom": 8 } },
+    "introLayout": { "columnStart": 0, "columnSpan": 14, "margin": { "top": 0, "bottom": 32 } },
+    "noteLayout":  { "columnStart": 0, "columnSpan": 14, "margin": { "top": 32, "bottom": 40 } },
+
+    "boxPoints": { "columnStart": 0,  "columnSpan": 6, "minimumHeight": 200,    "contentInset": true, "margin": { "top": 0, "bottom": 16 } },
+    "boxVh":     { "columnStart": 7,  "columnSpan": 6, "minimumHeight": "25vh", "contentInset": true, "margin": { "top": 0, "bottom": 16 } },
+    "boxVw":     { "columnStart": 14, "columnSpan": 6, "minimumHeight": "25vw", "contentInset": true, "margin": { "top": 0, "bottom": 16 } }
+  }
+}

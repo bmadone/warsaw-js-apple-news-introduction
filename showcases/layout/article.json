@@ -1,0 +1,83 @@
+{
+  "version": "1.17",
+  "identifier": "showcase-layout-20-columns",
+  "language": "en",
+  "title": "The 20-column grid",
+  "subtitle": "Every component says where it starts and how wide it is. That is the whole layout system.",
+  "layout": {
+    "columns": 20,
+    "width": 1024,
+    "margin": 60,
+    "gutter": 20
+  },
+  "metadata": {
+    "excerpt": "A visual showcase of columnStart and columnSpan in Apple News Format."
+  },
+  "documentStyle": {
+    "backgroundColor": "#FFFFFF"
+  },
+
+  "components": [
+    {
+      "role": "title",
+      "layout": "titleLayout",
+      "textStyle": "titleStyle",
+      "text": "The 20-column grid"
+    },
+    {
+      "role": "intro",
+      "layout": "introLayout",
+      "textStyle": "introStyle",
+      "text": "Twenty columns, counted from zero. A component states two numbers — where it starts, and how many columns it takes. Each bar below is a component, and its label is its own layout."
+    },
+
+    { "role": "body", "layout": "bar_0_20", "style": "barBlue",   "textStyle": "barLabel", "text": "columnStart 0 · columnSpan 20" },
+    { "role": "body", "layout": "bar_3_14", "style": "barTeal",   "textStyle": "barLabel", "text": "columnStart 3 · columnSpan 14" },
+    { "role": "body", "layout": "bar_2_16", "style": "barPurple", "textStyle": "barLabel", "text": "columnStart 2 · columnSpan 16" },
+    { "role": "body", "layout": "bar_6_8",  "style": "barAmber",  "textStyle": "barLabel", "text": "columnStart 6 · columnSpan 8" },
+    { "role": "body", "layout": "bar_13_7", "style": "barRose",   "textStyle": "barLabel", "text": "columnStart 13 · columnSpan 7" }
+  ],
+
+  "componentTextStyles": {
+    "titleStyle": {
+      "fontName": "HelveticaNeue-Bold",
+      "fontSize": 44,
+      "lineHeight": 52,
+      "textColor": "#111418",
+      "textAlignment": "left"
+    },
+    "introStyle": {
+      "fontName": "HelveticaNeue",
+      "fontSize": 19,
+      "lineHeight": 28,
+      "textColor": "#4A5560",
+      "textAlignment": "left"
+    },
+    "barLabel": {
+      "fontName": "Menlo-Bold",
+      "fontSize": 14,
+      "lineHeight": 20,
+      "textColor": "#FFFFFF",
+      "textAlignment": "left"
+    }
+  },
+
+  "componentStyles": {
+    "barBlue":   { "backgroundColor": "#1D4ED8" },
+    "barTeal":   { "backgroundColor": "#0F766E" },
+    "barPurple": { "backgroundColor": "#7C3AED" },
+    "barAmber":  { "backgroundColor": "#B45309" },
+    "barRose":   { "backgroundColor": "#BE123C" }
+  },
+
+  "componentLayouts": {
+    "titleLayout": { "columnStart": 0, "columnSpan": 20, "margin": { "top": 40, "bottom": 8 } },
+    "introLayout": { "columnStart": 0, "columnSpan": 14, "margin": { "top": 0, "bottom": 36 } },
+
+    "bar_0_20": { "columnStart": 0,  "columnSpan": 20, "minimumHeight": 52, "contentInset": true, "margin": { "top": 0, "bottom": 12 } },
+    "bar_3_14": { "columnStart": 3,  "columnSpan": 14, "minimumHeight": 52, "contentInset": true, "margin": { "top": 0, "bottom": 12 } },
+    "bar_2_16": { "columnStart": 2,  "columnSpan": 16, "minimumHeight": 52, "contentInset": true, "margin": { "top": 0, "bottom": 12 } },
+    "bar_6_8":  { "columnStart": 6,  "columnSpan": 8,  "minimumHeight": 52, "contentInset": true, "margin": { "top": 0, "bottom": 12 } },
+    "bar_13_7": { "columnStart": 13, "columnSpan": 7,  "minimumHeight": 52, "contentInset": true, "margin": { "top": 0, "bottom": 12 } }
+  }
+}

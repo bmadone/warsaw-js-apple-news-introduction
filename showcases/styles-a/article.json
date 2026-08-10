@@ -1,0 +1,43 @@
+{
+  "version": "1.17",
+  "identifier": "showcase-styles-a",
+  "language": "en",
+  "title": "The Quiet Comeback of the Night Train",
+  "layout": { "columns": 20, "width": 1024, "margin": 60, "gutter": 20 },
+  "documentStyle": { "backgroundColor": "#FFFFFF" },
+
+  "components": [
+    { "role": "title",     "layout": "titleLayout",  "textStyle": "titleStyle",  "text": "The Quiet Comeback of the Night Train" },
+    { "role": "author",    "layout": "bylineLayout", "textStyle": "bylineStyle", "text": "BY DMITRY MOISEIEV · 9 AUGUST" },
+    { "role": "intro",     "layout": "introLayout",  "textStyle": "introStyle",  "text": "Sleeper services were written off a decade ago. Now they sell out months in advance." },
+    { "role": "body",      "layout": "bodyLayout",   "textStyle": "bodyStyle",   "text": "The carriages are older than most of the people sleeping in them. Operators across Europe spent the last two winters pulling stock out of storage, repainting it, and putting it back on overnight routes that had been closed since the nineties." },
+    { "role": "pullquote", "layout": "quoteLayout",  "textStyle": "quoteStyle",  "style": "quoteBox", "text": "You board in one city, you have dinner, you go to sleep, and you wake up in another country." },
+    { "role": "body",      "layout": "bodyLayout",   "textStyle": "bodyStyle",   "text": "Demand is not coming from the people who abandoned the trains. It is coming from passengers who were children when the last of them stopped running, and who now compare a night in a bunk to a night in an airport hotel." }
+  ],
+
+  "componentTextStyles": {
+    "titleStyle":  { "fontName": "Georgia-Bold", "fontSize": 42, "lineHeight": 48, "textColor": "#111111", "textAlignment": "left" },
+    "bylineStyle": { "fontName": "HelveticaNeue-Medium", "fontSize": 12, "lineHeight": 18, "textColor": "#8A8A8A", "tracking": 0.08 },
+    "introStyle":  { "fontName": "Georgia", "fontSize": 20, "lineHeight": 30, "textColor": "#333333" },
+    "bodyStyle":   { "fontName": "Georgia", "fontSize": 17, "lineHeight": 27, "textColor": "#1A1A1A" },
+    "quoteStyle":  { "fontName": "Georgia-Italic", "fontSize": 24, "lineHeight": 34, "textColor": "#111111", "textAlignment": "left" }
+  },
+
+  "componentStyles": {
+    "quoteBox": {
+      "border": {
+        "all": { "width": 1, "color": "#111111" },
+        "left": false,
+        "right": false
+      }
+    }
+  },
+
+  "componentLayouts": {
+    "titleLayout":  { "columnStart": 2, "columnSpan": 14, "margin": { "top": 48, "bottom": 10 } },
+    "bylineLayout": { "columnStart": 2, "columnSpan": 14, "margin": { "top": 0,  "bottom": 24 } },
+    "introLayout":  { "columnStart": 2, "columnSpan": 14, "margin": { "top": 0,  "bottom": 20 } },
+    "bodyLayout":   { "columnStart": 2, "columnSpan": 14, "margin": { "top": 0,  "bottom": 18 } },
+    "quoteLayout":  { "columnStart": 2, "columnSpan": 14, "contentInset": true, "margin": { "top": 12, "bottom": 24 } }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "version": "1.17",
+  "identifier": "showcase-conditional",
+  "language": "en",
+  "title": "One mechanism for everything",
+  "layout": { "columns": 20, "width": 1024, "margin": 60, "gutter": 20 },
+
+  "colorScheme": { "automaticDarkModeEnabled": false },
+
+  "documentStyle": {
+    "backgroundColor": "#FFFFFF",
+    "conditional": [
+      {
+        "backgroundColor": "#101315",
+        "conditions": [ { "preferredColorScheme": "dark" } ]
+      }
+    ]
+  },
+
+  "components": [
+    { "role": "title", "layout": "titleLayout", "textStyle": "titleStyle", "text": "One list, every condition" },
+
+    { "role": "body", "layout": "bodyLayout", "textStyle": "bodyStyle",
+      "text": "Switch the system appearance. The background, this text and the panel below all change — each one carries its own variant inside its own style." },
+
+    { "role": "body", "layout": "panelLayout", "style": "panelStyle", "textStyle": "panelStyle-text",
+      "text": "COLOUR SCHEME\nlight: sand · dark: slate\n\nWIDTH\nwide: 10 columns, centred · narrow: full width" },
+
+    { "role": "body", "layout": "bodyLayout", "textStyle": "bodyStyle",
+      "text": "Now resize the window, or open the same file on a phone. The panel goes full width — same conditional list, different condition." }
+  ],
+
+  "componentTextStyles": {
+    "titleStyle": {
+      "fontName": "HelveticaNeue-Bold",
+      "fontSize": 40,
+      "lineHeight": 48,
+      "textColor": "#14181B",
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "conditions": [ { "preferredColorScheme": "dark" } ]
+        }
+      ]
+    },
+    "bodyStyle": {
+      "fontName": "HelveticaNeue",
+      "fontSize": 17,
+      "lineHeight": 26,
+      "textColor": "#14181B",
+      "conditional": [
+        {
+          "textColor": "#C8CDD2",
+          "conditions": [ { "preferredColorScheme": "dark" } ]
+        }
+      ]
+    },
+    "panelStyle-text": {
+      "fontName": "Menlo-Bold",
+      "fontSize": 14,
+      "lineHeight": 22,
+      "textColor": "#4A4340",
+      "conditional": [
+        {
+          "textColor": "#E8DFCF",
+          "conditions": [ { "preferredColorScheme": "dark" } ]
+        }
+      ]
+    }
+  },
+
+  "componentStyles": {
+    "panelStyle": {
+      "backgroundColor": "#F0E6D2",
+      "conditional": [
+        {
+          "backgroundColor": "#243038",
+          "conditions": [ { "preferredColorScheme": "dark" } ]
+        }
+      ]
+    }
+  },
+
+  "componentLayouts": {
+    "titleLayout": { "columnStart": 0, "columnSpan": 20, "margin": { "top": 40, "bottom": 16 } },
+    "bodyLayout":  { "columnStart": 0, "columnSpan": 14, "margin": { "top": 0, "bottom": 20 } },
+    "panelLayout": {
+      "columnStart": 5,
+      "columnSpan": 10,
+      "minimumHeight": 180,
+      "contentInset": true,
+      "margin": { "top": 12, "bottom": 24 },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [ { "maxColumns": 12 } ]
+        }
+      ]
+    }
+  }
+}

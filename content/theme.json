@@ -1,0 +1,63 @@
+{
+  "_comment": "Design tokens — the single source of truth for both clients. The web client turns these into CSS custom properties + prefers-color-scheme. The Apple News client expands them into named componentTextStyles/componentStyles with `conditional` dark-mode variants, because ANF has no variables.",
+
+  "breakpoints": {
+    "compact": 414,
+    "regular": 768,
+    "wide": 1024
+  },
+
+  "grid": {
+    "columns": 20,
+    "width": 1024,
+    "margin": 60,
+    "gutter": 20,
+    "bodyColumnStart": 3,
+    "bodyColumnSpan": 14,
+    "wideColumnStart": 1,
+    "wideColumnSpan": 18
+  },
+
+  "colors": {
+    "light": {
+      "background": "#FFFFFF",
+      "surface": "#F4F2EE",
+      "text": "#14181B",
+      "textMuted": "#6B7280",
+      "accent": "#1B6B4A",
+      "accentText": "#FFFFFF",
+      "border": "#DDD8D0",
+      "rule": "#E3DED6"
+    },
+    "dark": {
+      "background": "#101315",
+      "surface": "#1B1F23",
+      "text": "#F1F3F4",
+      "textMuted": "#9BA3AA",
+      "accent": "#5FD3A0",
+      "accentText": "#0C1A14",
+      "border": "#2C3237",
+      "rule": "#262B30"
+    }
+  },
+
+  "_fontsNote": "Web only. The Apple News client deliberately emits no `fontName` — articles inherit the News app's default typeface, which is what Apple recommends unless you have a licensed custom font. Weight and style are expressed with fontWeight/fontStyle instead.",
+
+  "fonts": {
+    "displayWeb": "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif",
+    "serifWeb": "Georgia, 'Iowan Old Style', serif",
+    "uiWeb": "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif",
+    "monoWeb": "ui-monospace, Menlo, Consolas, monospace"
+  },
+
+  "scale": {
+    "title": { "size": 44, "lineHeight": 50, "compactSize": 32, "compactLineHeight": 38 },
+    "intro": { "size": 22, "lineHeight": 30, "compactSize": 19, "compactLineHeight": 26 },
+    "heading": { "size": 28, "lineHeight": 34, "compactSize": 23, "compactLineHeight": 29 },
+    "subheading": { "size": 20, "lineHeight": 26, "compactSize": 18, "compactLineHeight": 24 },
+    "body": { "size": 18, "lineHeight": 28, "compactSize": 17, "compactLineHeight": 26 },
+    "caption": { "size": 13, "lineHeight": 18, "compactSize": 12, "compactLineHeight": 17 },
+    "table": { "size": 16, "lineHeight": 22, "compactSize": 15, "compactLineHeight": 21 },
+    "pullquote": { "size": 26, "lineHeight": 34, "compactSize": 21, "compactLineHeight": 28 }
+  }
+}

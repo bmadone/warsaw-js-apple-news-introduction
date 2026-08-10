@@ -1,0 +1,13 @@
+{
+  "name": "apple-news-mini-demo",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Mini backend + two clients demo for the Apple News Format presentation",
+  "scripts": {
+    "start": "node server.js",
+    "preview:web": "node preview-web.js",
+    "render:apple-news": "node clients/apple-news/render.js",
+    "render:web": "node clients/web/render.js",
+    "demo": "./run-demo.sh"
+  }
+}

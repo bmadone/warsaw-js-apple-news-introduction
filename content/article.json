@@ -1,0 +1,281 @@
+{
+  "_comment": "Generic CMS content model — NOT Apple News Format. Block `type` values intentionally mirror ANF role names so the mapping in each client stays obvious, but nothing here is ANF-specific: the web client renders the same blocks as plain HTML. Every asset referenced here lives in content/images/.",
+
+  "id": "szlak-wokol-tatr",
+  "headline": "Szlak Wokół Tatr: Two Days, Two Countries",
+  "subheadline": "A fully paved loop around the Tatra massif that crosses the Polish–Slovak border twice and climbs more than six vertical kilometres along the way",
+  "excerpt": "Everything you need to plan the Tatra loop by gravel, road or trekking bike — stages, elevation, where to sleep, and what to eat.",
+  "byline": "Dmitry Moiseiev",
+  "photographer": "Photographs by D. Moiseiev",
+  "illustrator": "Route data from CentrumRowerowe.pl",
+  "publishedDate": "2026-08-09",
+  "section": "Cycling",
+  "canonicalURL": "https://example.com/routes/szlak-wokol-tatr",
+
+  "heroImage": {
+    "file": "tatry.jpg",
+    "width": 2400,
+    "height": 1350,
+    "alt": "The High Tatra ridge on the horizon above a mown hayfield and a belt of spruce forest",
+    "credit": "D. Moiseiev"
+  },
+
+  "stats": {
+    "region": "Podhale, Tatry",
+    "bikeType": "Gravel, Road, Trekking",
+    "duration": "2 days",
+    "movingTime": "10:32:17",
+    "distanceKm": 263.19,
+    "difficulty": "Medium",
+    "elevationM": 6567,
+    "routeKind": "Gravel riding trail",
+    "loop": true,
+    "surface": "Asphalt 100%"
+  },
+
+  "blocks": [
+    {
+      "type": "heading2",
+      "text": "The route"
+    },
+    {
+      "type": "body",
+      "text": "If you have been looking for a demanding bikepacking trip that never leaves the tarmac, the Szlak Wokół Tatr is one of the best options in Central Europe. Ridden hard over two days it circles the entire Tatra massif, crossing between Poland and Slovakia twice and climbing more than six vertical kilometres in the process."
+    },
+    {
+      "type": "photo",
+      "file": "chapel-bike.jpg",
+      "width": 1500,
+      "height": 2000,
+      "alt": "A loaded grey gravel bike leaning against a wooden roadside shrine beside a small white chapel",
+      "caption": "A loaded gravel bike at a roadside shrine — the Polish side of the loop is dotted with them.",
+      "credit": "D. Moiseiev"
+    },
+    {
+      "type": "body",
+      "text": "The loop runs on public roads and dedicated cycle paths on both sides of the border. It is squarely a trip for experienced riders on road, trekking or gravel bikes: paved end to end, but the accumulated climbing turns it into a serious undertaking."
+    },
+    {
+      "type": "pullquote",
+      "text": "263 kilometres, 6,567 metres of climbing, and not a single kilometre off the tarmac."
+    },
+    {
+      "type": "body",
+      "text": "The trail is still being extended, and the routing changes as new segments open. Download a current GPX before you leave, and check for roadworks, diversions and seasonal closures."
+    },
+    {
+      "type": "heading3",
+      "text": "Towns along the way"
+    },
+    {
+      "type": "body",
+      "text": "Nowy Targ → Liptovský Mikuláš → Štrbské Pleso → Tatranská Kotlina → Murzasichle → Bukowina Tatrzańska → Nowy Targ"
+    },
+    {
+      "type": "figure",
+      "file": "river-tatras.jpg",
+      "width": 1500,
+      "height": 2000,
+      "alt": "A wide braided river bed with grassy banks and the Tatra range faint on the horizon",
+      "caption": "The route crosses the Czarny Dunajec on a bridge built specifically for cyclists.",
+      "credit": "D. Moiseiev"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "heading2",
+      "text": "Map and GPX"
+    },
+    {
+      "type": "body",
+      "text": "The planned route is only part of the official Szlak Wokół Tatr, which Polish and Slovak partners are developing jointly. Large stretches follow public roads, so summer traffic near the resorts is heavy. The first stage out of Nowy Targ is well built; the Slovak portion causes the trouble, because paths are poorly signed and cross each other constantly."
+    },
+    {
+      "type": "quote",
+      "text": "Check the GPX, the weather and the closures — in that order."
+    },
+    {
+      "type": "map",
+      "latitude": 49.4774,
+      "longitude": 20.0301,
+      "mapType": "hybrid",
+      "caption": "Nowy Targ — the natural start and finish of the loop.",
+      "items": [
+        { "latitude": 49.4774, "longitude": 20.0301, "caption": "Nowy Targ (start / finish)" },
+        { "latitude": 49.0847, "longitude": 19.6222, "caption": "Liptovský Mikuláš" },
+        { "latitude": 49.1197, "longitude": 20.0625, "caption": "Štrbské Pleso" },
+        { "latitude": 49.2372, "longitude": 20.2686, "caption": "Tatranská Kotlina" },
+        { "latitude": 49.3183, "longitude": 20.1044, "caption": "Bukowina Tatrzańska" }
+      ]
+    },
+    {
+      "type": "link_button",
+      "text": "Open the route on Strava",
+      "URL": "https://www.strava.com/routes/3393531262570374078"
+    },
+    {
+      "type": "embedwebvideo",
+      "URL": "https://www.youtube.com/watch?v=NxkPRhrwL2Q",
+      "caption": "Czy pętla wokół Tatr jest trudna? A complete guide to the route."
+    },
+    {
+      "type": "heading2",
+      "text": "Getting there"
+    },
+    {
+      "type": "body",
+      "text": "Nowy Targ is the best place to start. It is easy to reach by car and by public transport, and the train is far more comfortable than the bus. If there is no direct connection from your town, get to Kraków Główny and change there."
+    },
+    {
+      "type": "banner_advertisement"
+    },
+    {
+      "type": "heading2",
+      "text": "What to see"
+    },
+    {
+      "type": "body",
+      "text": "The mountain scenery is the main attraction, and because the loop runs on both sides of the border you see the massif from nearly every angle. Morning fog sitting in the valleys and the light on the ridges at sunset are worth the early starts on their own."
+    },
+    {
+      "type": "gallery",
+      "caption": "Two days around the massif.",
+      "items": [
+        {
+          "file": "bike-clouds.jpg",
+          "width": 1500,
+          "height": 2000,
+          "alt": "A loaded gravel bike resting on the verge of an empty road under a dramatic cloudy sky",
+          "caption": "Evening light on the Liptov basin."
+        },
+        {
+          "file": "forest-path.jpg",
+          "width": 1500,
+          "height": 2000,
+          "alt": "A smooth asphalt cycle path curving through spruce forest with a cloud-covered peak ahead",
+          "caption": "Purpose-built cycle path on the Polish side."
+        },
+        {
+          "file": "velo-dunajec.jpg",
+          "width": 1500,
+          "height": 2000,
+          "alt": "A gravel track running between a maize field and a wooded limestone ridge",
+          "caption": "Farm track along the Dunajec gorge."
+        }
+      ]
+    },
+    {
+      "type": "body",
+      "text": "One of the more interesting stops — and not an especially touristy one — is a small baroque church on the Slovak side, in Liptovské Matiašovce, whose massing looks more like a fortress than a parish church. At the foot of the High Tatras you pass Štrbské Pleso, where the forests and ridges reflect off the lake and you can restock, rest, or take a boat out."
+    },
+    {
+      "type": "heading2",
+      "text": "Where to stay"
+    },
+    {
+      "type": "body",
+      "text": "The Szlak Wokół Tatr is regularly described as one of the better organised cycling routes in Poland, and the first few dozen kilometres out of Nowy Targ are the reason why: spacious rest areas, fire pits, drinking water and shelters. Camping should be planned around campsites or land where the owner permits it."
+    },
+    {
+      "type": "datatable",
+      "caption": "Accommodation along the Polish section.",
+      "descriptors": [
+        { "key": "name", "label": "Place", "dataType": "string" },
+        { "key": "town", "label": "Town", "dataType": "string" },
+        { "key": "storage", "label": "Storage", "dataType": "string" },
+        { "key": "wash", "label": "Wash", "dataType": "string" },
+        { "key": "oneNight", "label": "1 night", "dataType": "string" }
+      ],
+      "records": [
+        { "name": "Chochołowskie Domki", "town": "Chochołów", "storage": "Yes", "wash": "Yes", "oneNight": "Yes" },
+        { "name": "Tylkówka", "town": "Rogoźnik", "storage": "Yes", "wash": "Yes", "oneNight": "Yes" },
+        { "name": "Hotel Harnaś", "town": "Bukowina Tatrzańska", "storage": "Yes", "wash": "Yes", "oneNight": "Yes" }
+      ]
+    },
+    {
+      "type": "aside",
+      "title": "Careful on the Slovak side",
+      "text": "Wild camping is not always legal once you cross the border. Inside the Slovak national park it is both risky — there is a real chance of meeting wildlife — and prohibited. Book ahead, or use a reservation app while you are on the road."
+    },
+    {
+      "type": "heading2",
+      "text": "Where to eat"
+    },
+    {
+      "type": "body",
+      "text": "Finding a good regional lunch is not hard. The Tatras have a strong food culture and the route passes through several of the busiest resort towns. The widest choice of highlander restaurants is in Nowy Targ, Murzasichle and Bukowina Tatrzańska."
+    },
+    {
+      "type": "htmltable",
+      "caption": "What to order.",
+      "html": "<table><thead><tr><th>Dish</th><th>What it is</th></tr></thead><tbody><tr><td>Kwaśnica</td><td>Sour cabbage soup, usually with ribs</td></tr><tr><td>Placek po zbójnicku</td><td>Potato pancake under a heavy goulash</td></tr><tr><td>Oscypek z żurawiną</td><td>Smoked sheep cheese with cranberry</td></tr><tr><td>Pstrąg</td><td>Baked trout</td></tr></tbody></table>"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "heading2",
+      "text": "Good to know"
+    },
+    {
+      "type": "body",
+      "text": "Mountain weather is unpredictable. Autumn and winter bring heavy snow that makes the route difficult and travel in that season genuinely risky. Summer is the right window: the roads are clear and the whole thing is far more pleasant."
+    },
+    {
+      "type": "heading3",
+      "text": "Practical notes"
+    },
+    {
+      "type": "body",
+      "text": "Shops can be sparse, so carry a repair kit and expect to be self-sufficient between towns. The weather shifts fast — rain gear is not optional. And if you take photographs, budget extra time; you will stop constantly."
+    },
+    {
+      "type": "mosaic",
+      "caption": "Details from the road.",
+      "items": [
+        {
+          "file": "chapel-bike.jpg",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Gravel bike at a wooden roadside shrine",
+          "caption": "Roadside shrine"
+        },
+        {
+          "file": "river-tatras.jpg",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Braided river bed with the Tatras behind",
+          "caption": "Czarny Dunajec"
+        },
+        {
+          "file": "bike-clouds.jpg",
+          "width": 1500,
+          "height": 2000,
+          "alt": "Bike on a road verge under heavy clouds",
+          "caption": "Liptov basin"
+        },
+        {
+          "file": "tatry.jpg",
+          "width": 2400,
+          "height": 1350,
+          "alt": "The Tatra ridge above the fields north of Nowy Targ",
+          "caption": "High Tatras"
+        }
+      ]
+    },
+    {
+      "type": "medium_rectangle_advertisement"
+    },
+    {
+      "type": "article_link",
+      "headline": "Polsko-słowacka przygoda: the Poprad valley by bike",
+      "URL": "https://example.com/routes/dolina-popradu",
+      "thumbnail": "velo-dunajec.jpg"
+    },
+    {
+      "type": "body",
+      "text": "The route described here is an inspiration and a planning starting point only. Check current weather, closures and traffic changes before you ride, and take the usual precautions."
+    }
+  ]
+}

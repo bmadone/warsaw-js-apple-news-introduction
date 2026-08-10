@@ -1,0 +1,1664 @@
+{
+  "version": "1.17",
+  "identifier": "szlak-wokol-tatr",
+  "language": "en",
+  "title": "Szlak Wokół Tatr: Two Days, Two Countries",
+  "subtitle": "A fully paved loop around the Tatra massif that crosses the Polish–Slovak border twice and climbs more than six vertical kilometres along the way",
+  "layout": {
+    "columns": 20,
+    "width": 1024,
+    "margin": 60,
+    "gutter": 20
+  },
+  "metadata": {
+    "excerpt": "Everything you need to plan the Tatra loop by gravel, road or trekking bike — stages, elevation, where to sleep, and what to eat.",
+    "thumbnailURL": "bundle://tatry.jpg",
+    "datePublished": "2026-08-09T09:00:00+02:00",
+    "authors": [
+      "Dmitry Moiseiev"
+    ],
+    "canonicalURL": "https://example.com/routes/szlak-wokol-tatr",
+    "keywords": [
+      "cycling",
+      "bikepacking",
+      "Tatra",
+      "Poland",
+      "Slovakia"
+    ]
+  },
+  "colorScheme": {
+    "automaticDarkModeEnabled": false
+  },
+  "documentStyle": {
+    "backgroundColor": "#FFFFFF",
+    "conditional": [
+      {
+        "backgroundColor": "#101315",
+        "conditions": [
+          {
+            "preferredColorScheme": "dark"
+          }
+        ]
+      }
+    ]
+  },
+  "components": [
+    {
+      "role": "section",
+      "layout": {
+        "columnStart": 0,
+        "columnSpan": 20,
+        "ignoreDocumentMargin": true
+      },
+      "scene": {
+        "type": "parallax_scale"
+      },
+      "components": [
+        {
+          "role": "header",
+          "layout": "headerLayout",
+          "style": {
+            "fill": {
+              "type": "image",
+              "URL": "bundle://tatry.jpg",
+              "fillMode": "cover",
+              "verticalAlignment": "center"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "title",
+      "layout": "titleLayout",
+      "textStyle": "titleStyle",
+      "text": "Szlak Wokół Tatr: Two Days, Two Countries"
+    },
+    {
+      "role": "intro",
+      "layout": "introLayout",
+      "textStyle": "introStyle",
+      "text": "A fully paved loop around the Tatra massif that crosses the Polish–Slovak border twice and climbs more than six vertical kilometres along the way"
+    },
+    {
+      "role": "byline",
+      "layout": "bylineLayout",
+      "textStyle": "bylineStyle",
+      "text": "Cycling · By Dmitry Moiseiev · 2026-08-09"
+    },
+    {
+      "role": "photographer",
+      "layout": "captionLayout",
+      "textStyle": "captionStyle",
+      "text": "Photographs by D. Moiseiev"
+    },
+    {
+      "role": "illustrator",
+      "layout": "captionLayout",
+      "textStyle": "captionStyle",
+      "text": "Route data from CentrumRowerowe.pl"
+    },
+    {
+      "role": "container",
+      "layout": "statsLayout",
+      "style": "surfaceStyle",
+      "components": [
+        {
+          "role": "heading3",
+          "textStyle": "asideTitleStyle",
+          "text": "Route at a glance"
+        },
+        {
+          "role": "datatable",
+          "style": "tableCardStyle",
+          "textStyle": "tableStyle",
+          "showDescriptorLabels": false,
+          "dataOrientation": "horizontal",
+          "data": {
+            "descriptors": [
+              {
+                "key": "field",
+                "label": "Field",
+                "dataType": "string"
+              },
+              {
+                "key": "value",
+                "label": "Value",
+                "dataType": "string"
+              }
+            ],
+            "records": [
+              {
+                "field": "Region",
+                "value": "Podhale, Tatry"
+              },
+              {
+                "field": "Bike type",
+                "value": "Gravel, Road, Trekking"
+              },
+              {
+                "field": "Duration",
+                "value": "2 days"
+              },
+              {
+                "field": "Moving time",
+                "value": "10:32:17"
+              },
+              {
+                "field": "Distance",
+                "value": "263.19 km"
+              },
+              {
+                "field": "Difficulty",
+                "value": "Medium"
+              },
+              {
+                "field": "Elevation gain",
+                "value": "6567 m"
+              },
+              {
+                "field": "Route kind",
+                "value": "Gravel riding trail"
+              },
+              {
+                "field": "Loop",
+                "value": "Yes"
+              },
+              {
+                "field": "Surface",
+                "value": "Asphalt 100%"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "role": "chapter",
+      "layout": {
+        "columnStart": 0,
+        "columnSpan": 20
+      },
+      "components": [
+        {
+          "role": "heading2",
+          "layout": "heading2Layout",
+          "textStyle": "heading2Style",
+          "text": "The route"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "If you have been looking for a demanding bikepacking trip that never leaves the tarmac, the Szlak Wokół Tatr is one of the best options in Central Europe. Ridden hard over two days it circles the entire Tatra massif, crossing between Poland and Slovakia twice and climbing more than six vertical kilometres in the process."
+        },
+        {
+          "role": "photo",
+          "layout": "photoLayout",
+          "URL": "bundle://chapel-bike.jpg",
+          "accessibilityCaption": "A loaded grey gravel bike leaning against a wooden roadside shrine beside a small white chapel"
+        },
+        {
+          "role": "caption",
+          "layout": "captionLayout",
+          "textStyle": "captionStyle",
+          "text": "A loaded gravel bike at a roadside shrine — the Polish side of the loop is dotted with them. (D. Moiseiev)"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "The loop runs on public roads and dedicated cycle paths on both sides of the border. It is squarely a trip for experienced riders on road, trekking or gravel bikes: paved end to end, but the accumulated climbing turns it into a serious undertaking."
+        },
+        {
+          "role": "pullquote",
+          "layout": "pullquoteLayout",
+          "textStyle": "pullquoteStyle",
+          "text": "263 kilometres, 6,567 metres of climbing, and not a single kilometre off the tarmac."
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "The trail is still being extended, and the routing changes as new segments open. Download a current GPX before you leave, and check for roadworks, diversions and seasonal closures."
+        },
+        {
+          "role": "heading3",
+          "layout": "heading3Layout",
+          "textStyle": "heading3Style",
+          "text": "Towns along the way"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "Nowy Targ → Liptovský Mikuláš → Štrbské Pleso → Tatranská Kotlina → Murzasichle → Bukowina Tatrzańska → Nowy Targ"
+        },
+        {
+          "role": "figure",
+          "layout": "photoLayout",
+          "URL": "bundle://river-tatras.jpg",
+          "accessibilityCaption": "A wide braided river bed with grassy banks and the Tatra range faint on the horizon"
+        },
+        {
+          "role": "caption",
+          "layout": "captionLayout",
+          "textStyle": "captionStyle",
+          "text": "The route crosses the Czarny Dunajec on a bridge built specifically for cyclists. (D. Moiseiev)"
+        },
+        {
+          "role": "divider",
+          "layout": "dividerLayout",
+          "stroke": {
+            "width": 1,
+            "color": "#E3DED6",
+            "conditional": [
+              {
+                "color": "#262B30",
+                "conditions": [
+                  {
+                    "preferredColorScheme": "dark"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "role": "heading2",
+          "layout": "heading2Layout",
+          "textStyle": "heading2Style",
+          "text": "Map and GPX"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "The planned route is only part of the official Szlak Wokół Tatr, which Polish and Slovak partners are developing jointly. Large stretches follow public roads, so summer traffic near the resorts is heavy. The first stage out of Nowy Targ is well built; the Slovak portion causes the trouble, because paths are poorly signed and cross each other constantly."
+        },
+        {
+          "role": "quote",
+          "layout": "quoteLayout",
+          "textStyle": "quoteStyle",
+          "text": "Check the GPX, the weather and the closures — in that order."
+        },
+        {
+          "role": "map",
+          "layout": "mediaLayout",
+          "latitude": 49.4774,
+          "longitude": 20.0301,
+          "mapType": "hybrid",
+          "caption": "Nowy Targ — the natural start and finish of the loop.",
+          "items": [
+            {
+              "latitude": 49.4774,
+              "longitude": 20.0301,
+              "caption": "Nowy Targ (start / finish)"
+            },
+            {
+              "latitude": 49.0847,
+              "longitude": 19.6222,
+              "caption": "Liptovský Mikuláš"
+            },
+            {
+              "latitude": 49.1197,
+              "longitude": 20.0625,
+              "caption": "Štrbské Pleso"
+            },
+            {
+              "latitude": 49.2372,
+              "longitude": 20.2686,
+              "caption": "Tatranská Kotlina"
+            },
+            {
+              "latitude": 49.3183,
+              "longitude": 20.1044,
+              "caption": "Bukowina Tatrzańska"
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "layout": "captionLayout",
+          "textStyle": "captionStyle",
+          "text": "Nowy Targ — the natural start and finish of the loop."
+        },
+        {
+          "role": "link_button",
+          "layout": "buttonLayout",
+          "style": "accentStyle",
+          "textStyle": "buttonStyle",
+          "text": "Open the route on Strava",
+          "URL": "https://www.strava.com/routes/3393531262570374078"
+        },
+        {
+          "role": "embedwebvideo",
+          "layout": "mediaLayout",
+          "URL": "https://www.youtube.com/watch?v=NxkPRhrwL2Q",
+          "caption": "Czy pętla wokół Tatr jest trudna? A complete guide to the route."
+        },
+        {
+          "role": "heading2",
+          "layout": "heading2Layout",
+          "textStyle": "heading2Style",
+          "text": "Getting there"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "Nowy Targ is the best place to start. It is easy to reach by car and by public transport, and the train is far more comfortable than the bus. If there is no direct connection from your town, get to Kraków Główny and change there."
+        },
+        {
+          "role": "banner_advertisement",
+          "layout": "adLayout",
+          "bannerType": "standard"
+        },
+        {
+          "role": "heading2",
+          "layout": "heading2Layout",
+          "textStyle": "heading2Style",
+          "text": "What to see"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "The mountain scenery is the main attraction, and because the loop runs on both sides of the border you see the massif from nearly every angle. Morning fog sitting in the valleys and the light on the ridges at sunset are worth the early starts on their own."
+        },
+        {
+          "role": "gallery",
+          "layout": "galleryLayout",
+          "items": [
+            {
+              "URL": "bundle://bike-clouds.jpg",
+              "caption": "Evening light on the Liptov basin.",
+              "accessibilityCaption": "A loaded gravel bike resting on the verge of an empty road under a dramatic cloudy sky"
+            },
+            {
+              "URL": "bundle://forest-path.jpg",
+              "caption": "Purpose-built cycle path on the Polish side.",
+              "accessibilityCaption": "A smooth asphalt cycle path curving through spruce forest with a cloud-covered peak ahead"
+            },
+            {
+              "URL": "bundle://velo-dunajec.jpg",
+              "caption": "Farm track along the Dunajec gorge.",
+              "accessibilityCaption": "A gravel track running between a maize field and a wooded limestone ridge"
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "layout": "captionLayout",
+          "textStyle": "captionStyle",
+          "text": "Two days around the massif."
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "One of the more interesting stops — and not an especially touristy one — is a small baroque church on the Slovak side, in Liptovské Matiašovce, whose massing looks more like a fortress than a parish church. At the foot of the High Tatras you pass Štrbské Pleso, where the forests and ridges reflect off the lake and you can restock, rest, or take a boat out."
+        },
+        {
+          "role": "heading2",
+          "layout": "heading2Layout",
+          "textStyle": "heading2Style",
+          "text": "Where to stay"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "The Szlak Wokół Tatr is regularly described as one of the better organised cycling routes in Poland, and the first few dozen kilometres out of Nowy Targ are the reason why: spacious rest areas, fire pits, drinking water and shelters. Camping should be planned around campsites or land where the owner permits it."
+        },
+        {
+          "role": "datatable",
+          "style": "tableSurfaceStyle",
+          "textStyle": "tableStyle",
+          "showDescriptorLabels": true,
+          "dataOrientation": "horizontal",
+          "data": {
+            "descriptors": [
+              {
+                "key": "name",
+                "label": "Place",
+                "dataType": "string"
+              },
+              {
+                "key": "town",
+                "label": "Town",
+                "dataType": "string"
+              },
+              {
+                "key": "storage",
+                "label": "Storage",
+                "dataType": "string"
+              },
+              {
+                "key": "wash",
+                "label": "Wash",
+                "dataType": "string"
+              },
+              {
+                "key": "oneNight",
+                "label": "1 night",
+                "dataType": "string"
+              }
+            ],
+            "records": [
+              {
+                "name": "Chochołowskie Domki",
+                "town": "Chochołów",
+                "storage": "Yes",
+                "wash": "Yes",
+                "oneNight": "Yes"
+              },
+              {
+                "name": "Tylkówka",
+                "town": "Rogoźnik",
+                "storage": "Yes",
+                "wash": "Yes",
+                "oneNight": "Yes"
+              },
+              {
+                "name": "Hotel Harnaś",
+                "town": "Bukowina Tatrzańska",
+                "storage": "Yes",
+                "wash": "Yes",
+                "oneNight": "Yes"
+              }
+            ]
+          },
+          "layout": "tableLayout"
+        },
+        {
+          "role": "caption",
+          "layout": "captionLayout",
+          "textStyle": "captionStyle",
+          "text": "Accommodation along the Polish section."
+        },
+        {
+          "role": "aside",
+          "layout": "asideLayout",
+          "style": "surfaceStyle",
+          "components": [
+            {
+              "role": "heading3",
+              "textStyle": "asideTitleStyle",
+              "text": "Careful on the Slovak side"
+            },
+            {
+              "role": "body",
+              "textStyle": "asideBodyStyle",
+              "text": "Wild camping is not always legal once you cross the border. Inside the Slovak national park it is both risky — there is a real chance of meeting wildlife — and prohibited. Book ahead, or use a reservation app while you are on the road."
+            }
+          ]
+        },
+        {
+          "role": "heading2",
+          "layout": "heading2Layout",
+          "textStyle": "heading2Style",
+          "text": "Where to eat"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "Finding a good regional lunch is not hard. The Tatras have a strong food culture and the route passes through several of the busiest resort towns. The widest choice of highlander restaurants is in Nowy Targ, Murzasichle and Bukowina Tatrzańska."
+        },
+        {
+          "role": "htmltable",
+          "layout": "tableLayout",
+          "style": "tableSurfaceStyle",
+          "textStyle": "tableStyle",
+          "html": "<table><thead><tr><th>Dish</th><th>What it is</th></tr></thead><tbody><tr><td>Kwaśnica</td><td>Sour cabbage soup, usually with ribs</td></tr><tr><td>Placek po zbójnicku</td><td>Potato pancake under a heavy goulash</td></tr><tr><td>Oscypek z żurawiną</td><td>Smoked sheep cheese with cranberry</td></tr><tr><td>Pstrąg</td><td>Baked trout</td></tr></tbody></table>"
+        },
+        {
+          "role": "caption",
+          "layout": "captionLayout",
+          "textStyle": "captionStyle",
+          "text": "What to order."
+        },
+        {
+          "role": "spacer",
+          "layout": "spacerLayout"
+        },
+        {
+          "role": "heading2",
+          "layout": "heading2Layout",
+          "textStyle": "heading2Style",
+          "text": "Good to know"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "Mountain weather is unpredictable. Autumn and winter bring heavy snow that makes the route difficult and travel in that season genuinely risky. Summer is the right window: the roads are clear and the whole thing is far more pleasant."
+        },
+        {
+          "role": "heading3",
+          "layout": "heading3Layout",
+          "textStyle": "heading3Style",
+          "text": "Practical notes"
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "Shops can be sparse, so carry a repair kit and expect to be self-sufficient between towns. The weather shifts fast — rain gear is not optional. And if you take photographs, budget extra time; you will stop constantly."
+        },
+        {
+          "role": "mosaic",
+          "layout": "galleryLayout",
+          "items": [
+            {
+              "URL": "bundle://chapel-bike.jpg",
+              "caption": "Roadside shrine",
+              "accessibilityCaption": "Gravel bike at a wooden roadside shrine"
+            },
+            {
+              "URL": "bundle://river-tatras.jpg",
+              "caption": "Czarny Dunajec",
+              "accessibilityCaption": "Braided river bed with the Tatras behind"
+            },
+            {
+              "URL": "bundle://bike-clouds.jpg",
+              "caption": "Liptov basin",
+              "accessibilityCaption": "Bike on a road verge under heavy clouds"
+            },
+            {
+              "URL": "bundle://tatry.jpg",
+              "caption": "High Tatras",
+              "accessibilityCaption": "The Tatra ridge above the fields north of Nowy Targ"
+            }
+          ]
+        },
+        {
+          "role": "caption",
+          "layout": "captionLayout",
+          "textStyle": "captionStyle",
+          "text": "Details from the road."
+        },
+        {
+          "role": "medium_rectangle_advertisement",
+          "layout": "adLayout"
+        },
+        {
+          "role": "article_link",
+          "layout": "articleLinkLayout",
+          "style": "surfaceStyle",
+          "components": [
+            {
+              "role": "article_thumbnail",
+              "URL": "bundle://velo-dunajec.jpg",
+              "fillMode": "cover",
+              "aspectRatio": 1.5
+            },
+            {
+              "role": "article_title",
+              "textStyle": "heading3Style",
+              "text": "Polsko-słowacka przygoda: the Poprad valley by bike"
+            }
+          ]
+        },
+        {
+          "role": "body",
+          "layout": "bodyLayout",
+          "textStyle": "bodyStyle",
+          "text": "The route described here is an inspiration and a planning starting point only. Check current weather, closures and traffic changes before you ride, and take the usual precautions."
+        }
+      ]
+    }
+  ],
+  "componentTextStyles": {
+    "default": {
+      "fontSize": 18,
+      "lineHeight": 28,
+      "textColor": "#14181B",
+      "linkStyle": {
+        "textColor": "#1B6B4A"
+      },
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "linkStyle": {
+            "textColor": "#5FD3A0"
+          },
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        }
+      ]
+    },
+    "titleStyle": {
+      "fontSize": 44,
+      "lineHeight": 50,
+      "textColor": "#14181B",
+      "fontWeight": 700,
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 32,
+          "lineHeight": 38,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "introStyle": {
+      "fontSize": 22,
+      "lineHeight": 30,
+      "textColor": "#6B7280",
+      "conditional": [
+        {
+          "textColor": "#9BA3AA",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 19,
+          "lineHeight": 26,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "bylineStyle": {
+      "fontSize": 13,
+      "lineHeight": 18,
+      "textColor": "#6B7280",
+      "conditional": [
+        {
+          "textColor": "#9BA3AA",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 12,
+          "lineHeight": 17,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "heading2Style": {
+      "fontSize": 28,
+      "lineHeight": 34,
+      "textColor": "#14181B",
+      "fontWeight": 700,
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 23,
+          "lineHeight": 29,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "heading3Style": {
+      "fontSize": 20,
+      "lineHeight": 26,
+      "textColor": "#14181B",
+      "fontWeight": 600,
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 18,
+          "lineHeight": 24,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "bodyStyle": {
+      "fontSize": 18,
+      "lineHeight": 28,
+      "textColor": "#14181B",
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 17,
+          "lineHeight": 26,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "captionStyle": {
+      "fontSize": 13,
+      "lineHeight": 18,
+      "textColor": "#6B7280",
+      "fontStyle": "italic",
+      "conditional": [
+        {
+          "textColor": "#9BA3AA",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 12,
+          "lineHeight": 17,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "pullquoteStyle": {
+      "fontSize": 26,
+      "lineHeight": 34,
+      "textColor": "#1B6B4A",
+      "fontWeight": 700,
+      "textAlignment": "center",
+      "conditional": [
+        {
+          "textColor": "#5FD3A0",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 21,
+          "lineHeight": 28,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "quoteStyle": {
+      "fontSize": 20,
+      "lineHeight": 26,
+      "textColor": "#14181B",
+      "fontStyle": "italic",
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 18,
+          "lineHeight": 24,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "asideTitleStyle": {
+      "fontSize": 20,
+      "lineHeight": 26,
+      "textColor": "#1B6B4A",
+      "fontWeight": 600,
+      "conditional": [
+        {
+          "textColor": "#5FD3A0",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 18,
+          "lineHeight": 24,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "asideBodyStyle": {
+      "fontSize": 18,
+      "lineHeight": 28,
+      "textColor": "#14181B",
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 17,
+          "lineHeight": 26,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "buttonStyle": {
+      "fontSize": 18,
+      "lineHeight": 28,
+      "textColor": "#FFFFFF",
+      "fontWeight": 600,
+      "textAlignment": "center",
+      "conditional": [
+        {
+          "textColor": "#0C1A14",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 17,
+          "lineHeight": 26,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "tableStyle": {
+      "fontSize": 16,
+      "lineHeight": 22,
+      "textColor": "#14181B",
+      "conditional": [
+        {
+          "textColor": "#F1F3F4",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        },
+        {
+          "fontSize": 15,
+          "lineHeight": 21,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "componentStyles": {
+    "surfaceStyle": {
+      "backgroundColor": "#F4F2EE",
+      "border": {
+        "all": {
+          "width": 1,
+          "color": "#DDD8D0"
+        },
+        "top": true,
+        "bottom": true,
+        "left": true,
+        "right": true
+      },
+      "conditional": [
+        {
+          "backgroundColor": "#1B1F23",
+          "border": {
+            "all": {
+              "width": 1,
+              "color": "#2C3237"
+            },
+            "top": true,
+            "bottom": true,
+            "left": true,
+            "right": true
+          },
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        }
+      ]
+    },
+    "accentStyle": {
+      "backgroundColor": "#1B6B4A",
+      "conditional": [
+        {
+          "backgroundColor": "#5FD3A0",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        }
+      ]
+    },
+    "adSlotStyle": {
+      "backgroundColor": "#F4F2EE",
+      "conditional": [
+        {
+          "backgroundColor": "#1B1F23",
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        }
+      ]
+    },
+    "tableSurfaceStyle": {
+      "backgroundColor": "#FFFFFF",
+      "border": {
+        "all": {
+          "width": 1,
+          "color": "#DDD8D0"
+        },
+        "top": true,
+        "bottom": true,
+        "left": true,
+        "right": true
+      },
+      "tableStyle": {
+        "headerRows": {
+          "backgroundColor": "#F4F2EE",
+          "divider": {
+            "width": 1,
+            "color": "#DDD8D0"
+          }
+        },
+        "headerCells": {
+          "padding": {
+            "top": 9,
+            "bottom": 9,
+            "left": 12,
+            "right": 12
+          },
+          "verticalAlignment": "center",
+          "horizontalAlignment": "left",
+          "textStyle": {
+            "fontWeight": 600,
+            "textColor": "#6B7280",
+            "fontSize": 12,
+            "textTransform": "uppercase",
+            "tracking": 0.06
+          }
+        },
+        "rows": {
+          "divider": {
+            "width": 1,
+            "color": "#E3DED6"
+          }
+        },
+        "cells": {
+          "padding": {
+            "top": 9,
+            "bottom": 9,
+            "left": 12,
+            "right": 12
+          },
+          "verticalAlignment": "center",
+          "horizontalAlignment": "left",
+          "textStyle": {
+            "textColor": "#14181B"
+          }
+        },
+        "columns": {
+          "minimumWidth": 88
+        }
+      },
+      "conditional": [
+        {
+          "backgroundColor": "#101315",
+          "border": {
+            "all": {
+              "width": 1,
+              "color": "#2C3237"
+            },
+            "top": true,
+            "bottom": true,
+            "left": true,
+            "right": true
+          },
+          "tableStyle": {
+            "headerRows": {
+              "backgroundColor": "#1B1F23",
+              "divider": {
+                "width": 1,
+                "color": "#2C3237"
+              }
+            },
+            "headerCells": {
+              "padding": {
+                "top": 9,
+                "bottom": 9,
+                "left": 12,
+                "right": 12
+              },
+              "verticalAlignment": "center",
+              "horizontalAlignment": "left",
+              "textStyle": {
+                "fontWeight": 600,
+                "textColor": "#9BA3AA",
+                "fontSize": 12,
+                "textTransform": "uppercase",
+                "tracking": 0.06
+              }
+            },
+            "rows": {
+              "divider": {
+                "width": 1,
+                "color": "#262B30"
+              }
+            },
+            "cells": {
+              "padding": {
+                "top": 9,
+                "bottom": 9,
+                "left": 12,
+                "right": 12
+              },
+              "verticalAlignment": "center",
+              "horizontalAlignment": "left",
+              "textStyle": {
+                "textColor": "#F1F3F4"
+              }
+            },
+            "columns": {
+              "minimumWidth": 88
+            }
+          },
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        }
+      ]
+    },
+    "tableCardStyle": {
+      "backgroundColor": "#F4F2EE",
+      "tableStyle": {
+        "headerRows": {
+          "backgroundColor": "#F4F2EE",
+          "divider": {
+            "width": 1,
+            "color": "#DDD8D0"
+          }
+        },
+        "headerCells": {
+          "padding": {
+            "top": 9,
+            "bottom": 9,
+            "left": 12,
+            "right": 12
+          },
+          "verticalAlignment": "center",
+          "horizontalAlignment": "left",
+          "textStyle": {
+            "fontWeight": 600,
+            "textColor": "#6B7280",
+            "fontSize": 12,
+            "textTransform": "uppercase",
+            "tracking": 0.06
+          }
+        },
+        "rows": {
+          "divider": {
+            "width": 1,
+            "color": "#E3DED6"
+          }
+        },
+        "cells": {
+          "padding": {
+            "top": 9,
+            "bottom": 9,
+            "left": 12,
+            "right": 12
+          },
+          "verticalAlignment": "center",
+          "horizontalAlignment": "left",
+          "textStyle": {
+            "textColor": "#14181B"
+          }
+        },
+        "columns": {
+          "minimumWidth": 88
+        }
+      },
+      "conditional": [
+        {
+          "backgroundColor": "#1B1F23",
+          "tableStyle": {
+            "headerRows": {
+              "backgroundColor": "#1B1F23",
+              "divider": {
+                "width": 1,
+                "color": "#2C3237"
+              }
+            },
+            "headerCells": {
+              "padding": {
+                "top": 9,
+                "bottom": 9,
+                "left": 12,
+                "right": 12
+              },
+              "verticalAlignment": "center",
+              "horizontalAlignment": "left",
+              "textStyle": {
+                "fontWeight": 600,
+                "textColor": "#9BA3AA",
+                "fontSize": 12,
+                "textTransform": "uppercase",
+                "tracking": 0.06
+              }
+            },
+            "rows": {
+              "divider": {
+                "width": 1,
+                "color": "#262B30"
+              }
+            },
+            "cells": {
+              "padding": {
+                "top": 9,
+                "bottom": 9,
+                "left": 12,
+                "right": 12
+              },
+              "verticalAlignment": "center",
+              "horizontalAlignment": "left",
+              "textStyle": {
+                "textColor": "#F1F3F4"
+              }
+            },
+            "columns": {
+              "minimumWidth": 88
+            }
+          },
+          "conditions": [
+            {
+              "preferredColorScheme": "dark"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "componentLayouts": {
+    "titleLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 40,
+        "bottom": 8
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "introLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "bottom": 12
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "bylineLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "bottom": 24
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "bodyLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 8,
+        "bottom": 8
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "heading2Layout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 32,
+        "bottom": 8
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "heading3Layout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 22,
+        "bottom": 6
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "captionLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 6,
+        "bottom": 20
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "quoteLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 20,
+        "bottom": 20
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "dividerLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 24,
+        "bottom": 24
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "galleryLayout": {
+      "columnStart": 1,
+      "columnSpan": 18,
+      "margin": {
+        "top": 16,
+        "bottom": 8
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "mediaLayout": {
+      "columnStart": 1,
+      "columnSpan": 18,
+      "margin": {
+        "top": 16,
+        "bottom": 8
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "tableLayout": {
+      "columnStart": 1,
+      "columnSpan": 18,
+      "margin": {
+        "top": 16,
+        "bottom": 16
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "statsLayout": {
+      "columnStart": 1,
+      "columnSpan": 18,
+      "margin": {
+        "top": 16,
+        "bottom": 16
+      },
+      "padding": {
+        "top": 16,
+        "bottom": 16,
+        "left": 16,
+        "right": 16
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "articleLinkLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 20,
+        "bottom": 20
+      },
+      "padding": {
+        "top": 14,
+        "bottom": 14,
+        "left": 14,
+        "right": 14
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "pullquoteLayout": {
+      "columnStart": 5,
+      "columnSpan": 10,
+      "margin": {
+        "top": 28,
+        "bottom": 28
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "buttonLayout": {
+      "columnStart": 7,
+      "columnSpan": 6,
+      "margin": {
+        "top": 16,
+        "bottom": 16
+      },
+      "padding": {
+        "top": 12,
+        "bottom": 12,
+        "left": 16,
+        "right": 16
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "headerLayout": {
+      "columnStart": 0,
+      "columnSpan": 20,
+      "ignoreViewportPadding": true,
+      "minimumHeight": "52vh",
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "ignoreViewportPadding": false,
+          "minimumHeight": "40vh",
+          "conditions": [
+            {
+              "minViewportWidth": 1024
+            }
+          ]
+        }
+      ]
+    },
+    "photoLayout": {
+      "columnStart": 1,
+      "columnSpan": 18,
+      "margin": {
+        "top": 16
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "ignoreViewportPadding": true,
+          "margin": {
+            "top": 12
+          },
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "asideLayout": {
+      "columnStart": 3,
+      "columnSpan": 14,
+      "margin": {
+        "top": 24,
+        "bottom": 24
+      },
+      "padding": {
+        "top": 18,
+        "bottom": 18,
+        "left": 18,
+        "right": 18
+      },
+      "conditional": [
+        {
+          "columnStart": 0,
+          "columnSpan": 20,
+          "padding": {
+            "top": 14,
+            "bottom": 14,
+            "left": 14,
+            "right": 14
+          },
+          "conditions": [
+            {
+              "maxViewportWidth": 414
+            }
+          ]
+        }
+      ]
+    },
+    "spacerLayout": {
+      "columnStart": 0,
+      "columnSpan": 20,
+      "minimumHeight": 40
+    },
+    "adLayout": {
+      "columnStart": 0,
+      "columnSpan": 20,
+      "margin": {
+        "top": 24,
+        "bottom": 24
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "1.17",
+  "identifier": "showcase-styles",
+  "language": "en",
+  "title": "Styles are named",
+  "layout": { "columns": 20, "width": 1024, "margin": 60, "gutter": 20 },
+
+  "components": [
+    { "role": "title", "layout": "titleLayout", "textStyle": "titleStyle", "text": "Styles are named" },
+
+    { "role": "body", "layout": "blockLayout", "style": "blue",   "textStyle": "label", "text": "style: blue" },
+    { "role": "body", "layout": "blockLayout", "style": "teal",   "textStyle": "label", "text": "style: teal" },
+    { "role": "body", "layout": "blockLayout", "style": "purple", "textStyle": "label", "text": "style: purple" },
+    { "role": "body", "layout": "blockLayout", "style": "blue",   "textStyle": "label", "text": "style: blue again — same style, reused" }
+  ],
+
+  "componentTextStyles": {
+    "titleStyle": { "fontName": "HelveticaNeue-Bold", "fontSize": 40, "textColor": "#14181B" },
+    "label":      { "fontName": "Menlo-Bold", "fontSize": 15, "textColor": "#FFFFFF" }
+  },
+
+  "componentStyles": {
+    "blue":   { "backgroundColor": "#1D4ED8" },
+    "teal":   { "backgroundColor": "#0F766E" },
+    "purple": { "backgroundColor": "#7C3AED" }
+  },
+
+  "componentLayouts": {
+    "titleLayout": { "columnStart": 0, "columnSpan": 20, "margin": { "top": 40, "bottom": 24 } },
+    "blockLayout": { "columnStart": 0, "columnSpan": 20, "minimumHeight": 80, "contentInset": true, "margin": { "top": 0, "bottom": 12 } }
+  }
+}
